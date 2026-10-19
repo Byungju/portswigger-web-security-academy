@@ -23,6 +23,7 @@ PortSwigger Web Security Academy 학습 기록을 정리하는 저장소입니�
 | 15 | WebSockets | [15-websocket](./15-websocket) |
 | 16 | Web Cache Poisoning | [16-web-cache-poisoning](./16-web-cache-poisoning) |
 | 17 | Insecure Deserialization | [17-insecure-deserialization](./17-insecure-deserialization) |
+| 18 | Information Disclosure | [18-infomation-disclosure](./18-infomation-disclosure) |
 
 ### 01. SQL Injection
 
@@ -273,3 +274,18 @@ PortSwigger Web Security Academy 학습 기록을 정리하는 저장소입니�
 | 003 | [Using application functionality to exploit insecure deserialization](./17-insecure-deserialization/003-deserialization-using-application-functionality.md) | Apprentice |
 | 004 | [Arbitrary object injection in PHP](./17-insecure-deserialization/004-deserialization-arbitrary-object-injection-php.md) | Practitioner |
 | 005 | [Exploiting Java deserialization with Apache Commons](./17-insecure-deserialization/005-deserialization-exploiting-java-apache-commons.md) | Practitioner |
+| 006 | [Exploiting PHP deserialization with a pre-built gadget chain](./17-insecure-deserialization/006-deserialization-exploiting-php-pre-built-gadget-chain.md) | Practitioner |
+| 007 | [Exploiting Ruby deserialization using a documented gadget chain](./17-insecure-deserialization/007-deserialization-ruby-documented-gadget-chain.md) | Practitioner |
+| 008 | [Developing a custom gadget chain for Java deserialization](./17-insecure-deserialization/008-deserialization-custom-gadget-chain-java.md) | Expert |
+| 009 | [Developing a custom gadget chain for PHP deserialization](./17-insecure-deserialization/009-deserialization-custom-gadget-chain-php.md) | Expert |
+| 010 | [Using PHAR deserialization to deploy a custom gadget chain](./17-insecure-deserialization/010-deserialization-phar-custom-gadget-chain.md) | Practitioner |
+
+### 18. Information Disclosure
+
+| # | 랩 | 난이도 |
+|---|-----|--------|
+| 001 | [Information disclosure in error messages](./18-infomation-disclosure/001-infodisclosure-error-messages.md) | Apprentice |
+| 002 | [Information disclosure on debug page](./18-infomation-disclosure/002-infodisclosure-debug-page.md) | Apprentice |
+| 003 | [Source code disclosure via backup files](./18-infomation-disclosure/003-infodisclosure-backup-files.md) | Apprentice |
+| 004 | [Authentication bypass via information disclosure](./18-infomation-disclosure/004-infodisclosure-authentication-bypass.md) | Apprentice |
+| 005 | [Information disclosure in version control history](./18-infomation-disclosure/005-infodisclosure-version-control-history.md) | Apprentice |
