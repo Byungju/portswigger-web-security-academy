@@ -24,6 +24,7 @@ PortSwigger Web Security Academy 학습 기록을 정리하는 저장소입니�
 | 16 | Web Cache Poisoning | [16-web-cache-poisoning](./16-web-cache-poisoning) |
 | 17 | Insecure Deserialization | [17-insecure-deserialization](./17-insecure-deserialization) |
 | 18 | Information Disclosure | [18-infomation-disclosure](./18-infomation-disclosure) |
+| 19 | Business Logic | [19-business-logic](./19-business-logic) |
 
 ### 01. SQL Injection
 
@@ -289,3 +290,20 @@ PortSwigger Web Security Academy 학습 기록을 정리하는 저장소입니�
 | 003 | [Source code disclosure via backup files](./18-infomation-disclosure/003-infodisclosure-backup-files.md) | Apprentice |
 | 004 | [Authentication bypass via information disclosure](./18-infomation-disclosure/004-infodisclosure-authentication-bypass.md) | Apprentice |
 | 005 | [Information disclosure in version control history](./18-infomation-disclosure/005-infodisclosure-version-control-history.md) | Apprentice |
+
+### 19. Business Logic
+
+| # | 랩 | 난이도 |
+|---|-----|--------|
+| 001 | [Excessive trust in client-side controls](./19-business-logic/001-business-logic-excessive-trust-in-client-side-controls.md) | Apprentice |
+| 002 | [High-level logic vulnerability](./19-business-logic/002-business-logic-high-level-logic-vulnerability.md) | Apprentice |
+| 003 | [Inconsistent security controls](./19-business-logic/003-business-logic-inconsistent-security-controls.md) | Apprentice |
+| 004 | [Flawed enforcement of business rules](./19-business-logic/004-business-logic-flawed-enforcement-of-business-rules.md) | Apprentice |
+| 005 | [Low-level logic flaw](./19-business-logic/005-business-logic-low-level-logic.md) | Practitioner |
+| 006 | [Inconsistent handling of exceptional input](./19-business-logic/006-business-logic-inconsistent-handling-of-exceptional-input.md) | Practitioner |
+| 007 | [Weak isolation on dual-use endpoint](./19-business-logic/007-business-logic-weak-isolation-on-dual-use-endpoint.md) | Practitioner |
+| 008 | [Insufficient workflow validation](./19-business-logic/008-business-logic-insufficient-workflow-validation.md) | Practitioner |
+| 009 | [Authentication bypass via flawed state machine](./19-business-logic/009-business-logic-authentication-bypass-via-flawed-state-machine.md) | Practitioner |
+| 010 | [Infinite money logic flaw](./19-business-logic/010-business-logic-infinite-money.md) | Practitioner |
+| 011 | [Authentication bypass via encryption oracle](./19-business-logic/011-business-logic-authentication-bypass-via-encryption-oracle.md) | Practitioner |
+| 012 | [Bypassing access controls using email address parsing discrepancies](./19-business-logic/012-business-logic-bypassing-access-controls-email-parsing-discrepancies.md) | Expert |
