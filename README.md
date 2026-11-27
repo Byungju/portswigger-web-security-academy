@@ -25,6 +25,7 @@ PortSwigger Web Security Academy 학습 기록을 정리하는 저장소입니�
 | 17 | Insecure Deserialization | [17-insecure-deserialization](./17-insecure-deserialization) |
 | 18 | Information Disclosure | [18-infomation-disclosure](./18-infomation-disclosure) |
 | 19 | Business Logic | [19-business-logic](./19-business-logic) |
+| 20 | HTTP Host Header Attacks | [20-host-attack](./20-host-attack) |
 
 ### 01. SQL Injection
 
@@ -307,3 +308,11 @@ PortSwigger Web Security Academy 학습 기록을 정리하는 저장소입니�
 | 010 | [Infinite money logic flaw](./19-business-logic/010-business-logic-infinite-money.md) | Practitioner |
 | 011 | [Authentication bypass via encryption oracle](./19-business-logic/011-business-logic-authentication-bypass-via-encryption-oracle.md) | Practitioner |
 | 012 | [Bypassing access controls using email address parsing discrepancies](./19-business-logic/012-business-logic-bypassing-access-controls-email-parsing-discrepancies.md) | Expert |
+
+### 20. HTTP Host Header Attacks
+
+| # | 랩 | 난이도 |
+|---|-----|--------|
+| 001 | [Basic password reset poisoning](./20-host-attack/001-host-header-basic-password-reset-poisoning.md) | Apprentice |
+| 002 | [Host header authentication bypass](./20-host-attack/002-host-header-authentication-bypass.md) | Practitioner |
+| 003 | [Web cache poisoning via ambiguous requests](./20-host-attack/003-host-header-web-cache-poisoning-via-ambiguous-requests.md) | Practitioner |
